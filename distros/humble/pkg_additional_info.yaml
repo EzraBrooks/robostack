@@ -2,8 +2,6 @@ apriltag:
   generate_dummy_package_with_run_deps:
     dep_name: apriltag
     max_pin: 'x.x.x'
-cartographer_ros:
-  additional_cmake_args: "-DCMAKE_WINDOWS_EXPORT_ALL_SYMBOLS=ON"
 eigenpy:
   generate_dummy_package_with_run_deps:
     dep_name: eigenpy
@@ -86,11 +84,6 @@ py_trees:
     dep_name: py-trees
     max_pin: 'x.x.x'
     override_version: 2.6.0
-rtabmap:
-  additional_cmake_args:
-    if: win
-    then: "-DWITH_QT=OFF -DBUILD_TOOLS=OFF -DBUILD_EXAMPLES=OFF -DWITH_GTSAM=OFF"
-    else: "-DWITH_QT=OFF -DBUILD_TOOLS=OFF -DBUILD_EXAMPLES=OFF"
 urdfdom:
   generate_dummy_package_with_run_deps:
     dep_name: urdfdom
@@ -111,13 +104,412 @@ ament_cmake_gtest:  # uses conda-forge's gtest instead of gtest_vendor's sources
   build_number: 23
 aruco_ros:  # its recipe test stops the node for sure (package tests hung on macOS)
   build_number: 23
+autoware_adapi_adaptors:
+  build_number: 29
+autoware_behavior_velocity_planner:
+  build_number: 29
+autoware_behavior_velocity_planner_common:
+  build_number: 29
+autoware_behavior_velocity_stop_line_module:
+  build_number: 29
+autoware_core:
+  build_number: 29
+autoware_core_api:
+  build_number: 29
+autoware_core_localization:
+  build_number: 29
+autoware_core_map:
+  build_number: 29
+autoware_core_perception:
+  build_number: 29
+autoware_core_planning:
+  build_number: 29
+autoware_crop_box_filter:
+  build_number: 29
+autoware_downsample_filters:
+  build_number: 29
+autoware_euclidean_cluster_object_detector:
+  build_number: 29
+autoware_ground_filter:
+  build_number: 29
+autoware_lanelet2_map_visualizer:
+  build_number: 29
+autoware_map_height_fitter:
+  build_number: 29
+autoware_map_loader:
+  build_number: 29
+autoware_motion_velocity_obstacle_stop_module:
+  build_number: 29
+autoware_motion_velocity_planner:
+  build_number: 29
+autoware_motion_velocity_planner_common:
+  build_number: 29
+autoware_ndt_scan_matcher:
+  build_number: 29
+autoware_object_recognition_utils:
+  build_number: 29
+autoware_point_types:
+  build_number: 29
+autoware_pose_initializer:
+  build_number: 29
+autoware_utils:
+  build_number: 29
+autoware_utils_pcl:
+  build_number: 29
+cartographer_ros:
+  additional_cmake_args: "-DCMAKE_WINDOWS_EXPORT_ALL_SYMBOLS=ON"
+  build_number: 29
+chomp_motion_planner:
+  build_number: 29
+clearpath_common:
+  build_number: 29
+clearpath_generator_common:
+  build_number: 29
+clearpath_manipulators:
+  build_number: 29
+cloudini_lib:
+  build_number: 29
+cloudini_ros:
+  build_number: 29
+coal:
+  build_number: 29
+desktop:
+  build_number: 29
+desktop_full:
+  build_number: 29
+dual_laser_merger:
+  build_number: 29
+easynav:
+  build_number: 29
+easynav_bonxai_maps_manager:
+  build_number: 29
+easynav_controller:
+  build_number: 29
+easynav_core:
+  build_number: 29
+easynav_costmap_localizer:
+  build_number: 29
+easynav_costmap_maps_manager:
+  build_number: 29
+easynav_costmap_planner:
+  build_number: 29
+easynav_diagnostic_recovery:
+  build_number: 29
+easynav_fusion_localizer:
+  build_number: 29
+easynav_localizer:
+  build_number: 29
+easynav_maps_manager:
+  build_number: 29
+easynav_mhamcl_localizer:
+  build_number: 29
+easynav_mpc_controller:
+  build_number: 29
+easynav_mppi_controller:
+  build_number: 29
+easynav_nav2_bridge:
+  build_number: 29
+easynav_navmap_localizer:
+  build_number: 29
+easynav_navmap_maps_manager:
+  build_number: 29
+easynav_navmap_planner:
+  build_number: 29
+easynav_octomap_maps_manager:
+  build_number: 29
+easynav_planner:
+  build_number: 29
+easynav_recovery:
+  build_number: 29
+easynav_regulated_pp_controller:
+  build_number: 29
+easynav_routes_maps_manager:
+  build_number: 29
+easynav_sensors:
+  build_number: 29
+easynav_serest_controller:
+  build_number: 29
+easynav_simple_controller:
+  build_number: 29
+easynav_simple_localizer:
+  build_number: 29
+easynav_simple_maps_manager:
+  build_number: 29
+easynav_simple_planner:
+  build_number: 29
+easynav_simple_recovery:
+  build_number: 29
+easynav_system:
+  build_number: 29
+easynav_vff_controller:
+  build_number: 29
+franka_bringup:
+  build_number: 29
+franka_example_controllers:
+  build_number: 29
+franka_fr3_moveit_config:
+  build_number: 29
+franka_gazebo_bringup:
+  build_number: 29
+franka_gripper:
+  build_number: 29
+franka_hardware:
+  build_number: 29
+franka_ign_ros2_control:
+  build_number: 29
+franka_robot_state_broadcaster:
+  build_number: 29
+franka_ros2:
+  build_number: 29
+franka_semantic_components:
+  build_number: 29
+geometric_shapes:
+  build_number: 29
+grid_map:
+  build_number: 29
+grid_map_demos:
+  build_number: 29
+grid_map_pcl:
+  build_number: 29
+grid_map_sdf:
+  build_number: 29
+iiwa14_moveit_config:
+  build_number: 29
+iiwa7_moveit_config:
+  build_number: 29
+kinova_gen3_6dof_robotiq_2f_85_moveit_config:
+  build_number: 29
+kinova_gen3_7dof_robotiq_2f_85_moveit_config:
+  build_number: 29
+kinova_gen3_lite_moveit_config:
+  build_number: 29
+lbr_bringup:
+  build_number: 29
+lbr_demos_cpp:
+  build_number: 29
+lbr_demos_py:
+  build_number: 29
+lbr_fri_ros2_stack:
+  build_number: 29
+lbr_moveit_cpp:
+  build_number: 29
+libfranka:
+  build_number: 29
+med14_moveit_config:
+  build_number: 29
+med7_moveit_config:
+  build_number: 29
+mola:
+  build_number: 29
+mola_bridge_ros2:
+  build_number: 29
+mola_input_rawlog:
+  build_number: 29
+mola_input_rosbag2:
+  build_number: 29
+mola_input_video:
+  build_number: 29
+mola_kernel:
+  build_number: 29
+mola_launcher:
+  build_number: 29
+mola_metric_maps:
+  build_number: 29
+mola_pose_list:
+  build_number: 29
+mola_relocalization:
+  build_number: 29
+mola_viz:
+  build_number: 29
+motion_capture_tracking:
+  build_number: 29
+moveit:
+  build_number: 29
+moveit_chomp_optimizer_adapter:
+  build_number: 29
+moveit_core:
+  build_number: 29
+moveit_hybrid_planning:
+  build_number: 29
+moveit_kinematics:
+  build_number: 29
+moveit_planners:
+  build_number: 29
+moveit_planners_chomp:
+  build_number: 29
+moveit_planners_ompl:
+  build_number: 29
+moveit_plugins:
+  build_number: 29
+moveit_py:
+  build_number: 29
+moveit_resources_prbt_ikfast_manipulator_plugin:
+  build_number: 29
+moveit_resources_prbt_moveit_config:
+  build_number: 29
+moveit_resources_prbt_pg70_support:
+  build_number: 29
+moveit_ros:
+  build_number: 29
+moveit_ros_benchmarks:
+  build_number: 29
+moveit_ros_control_interface:
+  build_number: 29
+moveit_ros_move_group:
+  build_number: 29
+moveit_ros_occupancy_map_monitor:
+  build_number: 29
+moveit_ros_perception:
+  build_number: 29
+moveit_ros_planning:
+  build_number: 29
+moveit_ros_planning_interface:
+  build_number: 29
+moveit_ros_robot_interaction:
+  build_number: 29
+moveit_ros_visualization:
+  build_number: 29
+moveit_ros_warehouse:
+  build_number: 29
+moveit_runtime:
+  build_number: 29
+moveit_servo:
+  build_number: 29
+moveit_setup_app_plugins:
+  build_number: 29
+moveit_setup_assistant:
+  build_number: 29
+moveit_setup_controllers:
+  build_number: 29
+moveit_setup_core_plugins:
+  build_number: 29
+moveit_setup_framework:
+  build_number: 29
+moveit_setup_srdf_plugins:
+  build_number: 29
+moveit_simple_controller_manager:
+  build_number: 29
+moveit_task_constructor_capabilities:
+  build_number: 29
+moveit_task_constructor_core:
+  build_number: 29
+moveit_task_constructor_demo:
+  build_number: 29
+moveit_visual_tools:
+  build_number: 29
+mp2p_icp:
+  build_number: 29
+mp2p_icp_core:
+  build_number: 29
+mp2p_icp_viz:
+  build_number: 29
 mrpt_gui:
   build_number: 24
+mrpt_hwdrivers:
+  build_number: 29
+mrpt_libros_bridge:
+  build_number: 29
+mrpt_maps:
+  build_number: 29
+nav2_bringup:
+  build_number: 29
+nav2_mppi_controller:
+  build_number: 29
+nav2_route:
+  build_number: 29
+navigation2:
+  build_number: 29
+navmap_examples:
+  build_number: 29
+navmap_ros:
+  build_number: 29
+navmap_rviz_plugin:
+  build_number: 29
+navmap_tools:
+  build_number: 29
+octomap_ros:
+  build_number: 29
+octomap_rviz_plugins:
+  build_number: 29
+octomap_server:
+  build_number: 29
+onnxruntime_vendor:
+  build_number: 29
+ouster_ros:
+  build_number: 29
+pcl_conversions:
+  build_number: 29
+pcl_ros:
+  build_number: 29
+perception:
+  build_number: 29
+perception_pcl:
+  build_number: 29
+pick_ik:
+  build_number: 29
+pilz_industrial_motion_planner:
+  build_number: 29
+pilz_industrial_motion_planner_testutils:
+  build_number: 29
+pinocchio:
+  build_number: 29
+rtabmap:
+  additional_cmake_args:
+    if: win
+    then: "-DWITH_QT=OFF -DBUILD_TOOLS=OFF -DBUILD_EXAMPLES=OFF -DWITH_GTSAM=OFF"
+    else: "-DWITH_QT=OFF -DBUILD_TOOLS=OFF -DBUILD_EXAMPLES=OFF"
+  build_number: 29
+rtabmap_conversions:
+  build_number: 29
+rtabmap_demos:
+  build_number: 29
+rtabmap_examples:
+  build_number: 29
+rtabmap_launch:
+  build_number: 29
+rtabmap_odom:
+  build_number: 29
+rtabmap_ros:
+  build_number: 29
 rtabmap_slam:  # its recipe test stops the node for sure (package tests hung on macOS)
-  build_number: 23
+  build_number: 29
+rtabmap_sync:
+  build_number: 29
+rtabmap_util:
+  build_number: 29
 spatio_temporal_voxel_layer:
-  build_number: 23
+  build_number: 29
+turtlebot3:
+  build_number: 29
+turtlebot3_cartographer:
+  build_number: 29
+turtlebot3_navigation2:
+  build_number: 29
+turtlebot4_ignition_bringup:
+  build_number: 29
+turtlebot4_navigation:
+  build_number: 29
+turtlebot4_python_tutorials:
+  build_number: 29
+turtlebot4_simulator:
+  build_number: 29
+turtlebot4_tutorials:
+  build_number: 29
+ur:
+  build_number: 29
+ur_moveit_config:
+  build_number: 29
+ur_simulation_gz:
+  build_number: 29
 urdf:  # drop deprecated urdf_world/types.h include (ros2/urdf#54) for headers 3.x
   build_number: 23
 urdf_parser_plugin:  # use urdf_model/types.h (ros2/urdf#54) for headers 3.x
   build_number: 23
+velodyne:
+  build_number: 29
+velodyne_pointcloud:
+  build_number: 29
+visp:
+  build_number: 29
+yasmin_pcl:
+  build_number: 29

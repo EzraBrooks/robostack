@@ -1,5 +1,3 @@
-cartographer_ros:
-  additional_cmake_args: "-DCMAKE_WINDOWS_EXPORT_ALL_SYMBOLS=ON -DCMAKE_CXX_FLAGS=-DBOOST_ZLIB_BINARY=kernel32"
 eigenpy:
   generate_dummy_package_with_run_deps:
     dep_name: eigenpy
@@ -55,45 +53,14 @@ proxsuite:
     dep_name: proxsuite
     max_pin: 'x.x'
     override_version: '0.7.3'
-roboplan:
-  generate_dummy_package_with_run_deps:
-    dep_name: roboplan-python
-    max_pin: 'x.x'
-roboplan_cartesian_planning:
-  generate_dummy_package_with_run_deps:
-    dep_name: roboplan-cartesian-planning-python
-    max_pin: 'x.x'
 roboplan_common:
   generate_dummy_package_with_run_deps:
     dep_name: roboplan-common
-    max_pin: 'x.x'
-roboplan_core:
-  generate_dummy_package_with_run_deps:
-    dep_name: roboplan-core-python
     max_pin: 'x.x'
 roboplan_example_models:
   generate_dummy_package_with_run_deps:
     dep_name: roboplan-example-models-python
     max_pin: 'x.x'
-roboplan_oink:
-  generate_dummy_package_with_run_deps:
-    dep_name: roboplan-oink-python
-    max_pin: 'x.x'
-roboplan_rrt:
-  generate_dummy_package_with_run_deps:
-    dep_name: roboplan-rrt-python
-    max_pin: 'x.x'
-roboplan_simple_ik:
-  generate_dummy_package_with_run_deps:
-    dep_name: roboplan-simple-ik-python
-    max_pin: 'x.x'
-roboplan_toppra:
-  generate_dummy_package_with_run_deps:
-    dep_name: roboplan-toppra-python
-    max_pin: 'x.x'
-rtabmap:
-  # its tests (corelib/test) don't build with MSVC (as in jazzy, same 0.23.13)
-  additional_cmake_args: -DBUILD_TESTING=OFF
 toppra:
   generate_dummy_package_with_run_deps:
     dep_name: toppra-python
@@ -115,30 +82,462 @@ zenoh_cpp_vendor:
 # Remove build_number fields below on new full rebuild
 aruco_ros:  # its recipe test stops the node for sure (package tests hung on macOS)
   build_number: 31
+autoware_adapi_adaptors:
+  build_number: 36
+autoware_behavior_velocity_planner:
+  build_number: 36
+autoware_behavior_velocity_planner_common:
+  build_number: 36
+autoware_behavior_velocity_stop_line_module:
+  build_number: 36
+autoware_core:
+  build_number: 36
+autoware_core_api:
+  build_number: 36
+autoware_core_localization:
+  build_number: 36
+autoware_core_map:
+  build_number: 36
+autoware_core_perception:
+  build_number: 36
+autoware_core_planning:
+  build_number: 36
+autoware_crop_box_filter:
+  build_number: 36
+autoware_downsample_filters:
+  build_number: 36
+autoware_euclidean_cluster_object_detector:
+  build_number: 36
+autoware_ground_filter:
+  build_number: 36
+autoware_lanelet2_map_visualizer:
+  build_number: 36
+autoware_map_height_fitter:
+  build_number: 36
+autoware_map_loader:
+  build_number: 36
+autoware_motion_velocity_obstacle_stop_module:
+  build_number: 36
+autoware_motion_velocity_planner:
+  build_number: 36
+autoware_motion_velocity_planner_common:
+  build_number: 36
+autoware_ndt_scan_matcher:
+  build_number: 36
+autoware_object_recognition_utils:
+  build_number: 36
+autoware_point_types:
+  build_number: 36
+autoware_pose_initializer:
+  build_number: 36
+autoware_utils:
+  build_number: 36
+autoware_utils_pcl:
+  build_number: 36
+cartographer_ros:
+  additional_cmake_args: "-DCMAKE_WINDOWS_EXPORT_ALL_SYMBOLS=ON -DCMAKE_CXX_FLAGS=-DBOOST_ZLIB_BINARY=kernel32"
+  build_number: 36
+chomp_motion_planner:
+  build_number: 36
+cloudini_lib:
+  build_number: 36
+cloudini_ros:
+  build_number: 36
+coal:
+  build_number: 36
+desktop:
+  build_number: 36
+desktop_full:
+  build_number: 36
+dual_laser_merger:
+  build_number: 36
+easynav:
+  build_number: 36
+easynav_bonxai_maps_manager:
+  build_number: 36
+easynav_controller:
+  build_number: 36
+easynav_core:
+  build_number: 36
+easynav_costmap_localizer:
+  build_number: 36
+easynav_costmap_maps_manager:
+  build_number: 36
+easynav_costmap_planner:
+  build_number: 36
+easynav_diagnostic_recovery:
+  build_number: 36
+easynav_fusion_localizer:
+  build_number: 36
+easynav_localizer:
+  build_number: 36
+easynav_maps_manager:
+  build_number: 36
+easynav_mhamcl_localizer:
+  build_number: 36
+easynav_mpc_controller:
+  build_number: 36
+easynav_mppi_controller:
+  build_number: 36
+easynav_nav2_bridge:
+  build_number: 36
+easynav_navmap_localizer:
+  build_number: 36
+easynav_navmap_maps_manager:
+  build_number: 36
+easynav_navmap_planner:
+  build_number: 36
+easynav_octomap_maps_manager:
+  build_number: 36
+easynav_planner:
+  build_number: 36
+easynav_playground_kobuki:
+  build_number: 36
+easynav_playground_kobuki_worlds:
+  build_number: 36
+easynav_playground_omni:
+  build_number: 36
+easynav_playground_omni_worlds:
+  build_number: 36
+easynav_playground_summit:
+  build_number: 36
+easynav_playground_summit_worlds:
+  build_number: 36
+easynav_playground_tiago:
+  build_number: 36
+easynav_playground_tiago_worlds:
+  build_number: 36
+easynav_recovery:
+  build_number: 36
+easynav_regulated_pp_controller:
+  build_number: 36
+easynav_routes_maps_manager:
+  build_number: 36
+easynav_sensors:
+  build_number: 36
+easynav_serest_controller:
+  build_number: 36
+easynav_simple_controller:
+  build_number: 36
+easynav_simple_localizer:
+  build_number: 36
+easynav_simple_maps_manager:
+  build_number: 36
+easynav_simple_planner:
+  build_number: 36
+easynav_simple_recovery:
+  build_number: 36
+easynav_system:
+  build_number: 36
+easynav_vff_controller:
+  build_number: 36
 fuse_viz:
   build_number: 31
+geometric_shapes:
+  build_number: 36
 grid_map_rviz_plugin:
   build_number: 31
+gz_dartsim_vendor:
+  build_number: 36
 gz_gui_vendor:
-  build_number: 33
+  build_number: 36
+gz_ogre_next_vendor:
+  build_number: 36
+gz_physics_vendor:
+  build_number: 36
+gz_rendering_vendor:
+  build_number: 36
+gz_ros2_control:
+  build_number: 36
+gz_ros2_control_demos:
+  build_number: 36
 gz_sensors_vendor:
-  build_number: 33
+  build_number: 36
 gz_sim_vendor:
-  build_number: 33
+  build_number: 36
 gz_transport_vendor:
   build_number: 33
+kinova_gen3_6dof_robotiq_2f_85_moveit_config:
+  build_number: 36
+kinova_gen3_7dof_robotiq_2f_85_moveit_config:
+  build_number: 36
+kinova_gen3_lite_moveit_config:
+  build_number: 36
+kortex_bringup:
+  build_number: 36
+kortex_description:
+  build_number: 36
+livox_ros_driver2:
+  build_number: 36
+mola:
+  build_number: 36
+mola_bridge_ros2:
+  build_number: 36
+mola_input_rawlog:
+  build_number: 36
+mola_input_rosbag2:
+  build_number: 36
+mola_input_video:
+  build_number: 36
+mola_kernel:
+  build_number: 36
+mola_launcher:
+  build_number: 36
+mola_metric_maps:
+  build_number: 36
+mola_pose_list:
+  build_number: 36
+mola_relocalization:
+  build_number: 36
+mola_viz:
+  build_number: 36
+motion_capture_tracking:
+  build_number: 36
+moveit:
+  build_number: 36
+moveit_core:
+  build_number: 36
+moveit_hybrid_planning:
+  build_number: 36
+moveit_kinematics:
+  build_number: 36
+moveit_planners:
+  build_number: 36
+moveit_planners_chomp:
+  build_number: 36
+moveit_planners_ompl:
+  build_number: 36
+moveit_planners_stomp:
+  build_number: 36
+moveit_plugins:
+  build_number: 36
+moveit_py:
+  build_number: 36
+moveit_resources_prbt_ikfast_manipulator_plugin:
+  build_number: 36
+moveit_resources_prbt_moveit_config:
+  build_number: 36
+moveit_resources_prbt_pg70_support:
+  build_number: 36
+moveit_ros:
+  build_number: 36
+moveit_ros_benchmarks:
+  build_number: 36
+moveit_ros_control_interface:
+  build_number: 36
+moveit_ros_move_group:
+  build_number: 36
+moveit_ros_occupancy_map_monitor:
+  build_number: 36
+moveit_ros_perception:
+  build_number: 36
+moveit_ros_planning:
+  build_number: 36
+moveit_ros_planning_interface:
+  build_number: 36
+moveit_ros_robot_interaction:
+  build_number: 36
+moveit_ros_trajectory_cache:
+  build_number: 36
 moveit_ros_visualization:
-  build_number: 31
+  build_number: 36
+moveit_ros_warehouse:
+  build_number: 36
+moveit_runtime:
+  build_number: 36
+moveit_servo:
+  build_number: 36
+moveit_setup_app_plugins:
+  build_number: 36
+moveit_setup_assistant:
+  build_number: 36
+moveit_setup_controllers:
+  build_number: 36
+moveit_setup_core_plugins:
+  build_number: 36
+moveit_setup_framework:
+  build_number: 36
+moveit_setup_srdf_plugins:
+  build_number: 36
+moveit_simple_controller_manager:
+  build_number: 36
+moveit_task_constructor_capabilities:
+  build_number: 36
+moveit_task_constructor_core:
+  build_number: 36
+moveit_task_constructor_demo:
+  build_number: 36
 moveit_task_constructor_visualization:
-  build_number: 31
+  build_number: 36
+moveit_visual_tools:
+  build_number: 36
+mp2p_icp:
+  build_number: 36
+mp2p_icp_core:
+  build_number: 36
+mp2p_icp_viz:
+  build_number: 36
 mrpt_gui:
-  build_number: 34
+  build_number: 36
+mrpt_hwdrivers:
+  build_number: 36
+mrpt_libros_bridge:
+  build_number: 36
+mrpt_maps:
+  build_number: 36
+nav2_bringup:
+  build_number: 36
+nav2_minimal_tb3_sim:
+  build_number: 36
+nav2_minimal_tb4_sim:
+  build_number: 36
+nav2_route:
+  build_number: 36
 nav2_rviz_plugins:
-  build_number: 31
+  build_number: 36
+navigation2:
+  build_number: 36
+navmap_examples:
+  build_number: 36
+navmap_ros:
+  build_number: 36
+navmap_rviz_plugin:
+  build_number: 36
+navmap_tools:
+  build_number: 36
+octomap_ros:
+  build_number: 36
+octomap_server:
+  build_number: 36
+onnxruntime_vendor:
+  build_number: 36
+ouster_ros:
+  build_number: 36
+pcl_conversions:
+  build_number: 36
+pcl_ros:
+  build_number: 36
+perception:
+  build_number: 36
+perception_pcl:
+  build_number: 36
+pick_ik:
+  build_number: 36
+pilz_industrial_motion_planner:
+  build_number: 36
+pilz_industrial_motion_planner_testutils:
+  build_number: 36
+pinocchio:
+  build_number: 36
+rmf_battery:
+  build_number: 36
+rmf_demos:
+  build_number: 36
+rmf_demos_fleet_adapter:
+  build_number: 36
+rmf_fleet_adapter:
+  build_number: 36
+rmf_fleet_adapter_python:
+  build_number: 36
+rmf_reservation_node:
+  build_number: 36
+rmf_task:
+  build_number: 36
+rmf_task_ros2:
+  build_number: 36
+rmf_task_sequence:
+  build_number: 36
+rmf_traffic:
+  build_number: 36
+rmf_traffic_ros2:
+  build_number: 36
+rmf_visualization:
+  build_number: 36
+rmf_visualization_navgraphs:
+  build_number: 36
+rmf_visualization_rviz2_plugins:
+  build_number: 36
+rmf_visualization_schedule:
+  build_number: 36
+roboplan:
+  generate_dummy_package_with_run_deps:
+    dep_name: roboplan-python
+    max_pin: 'x.x'
+  build_number: 36
+roboplan_cartesian_planning:
+  generate_dummy_package_with_run_deps:
+    dep_name: roboplan-cartesian-planning-python
+    max_pin: 'x.x'
+  build_number: 36
+roboplan_core:
+  generate_dummy_package_with_run_deps:
+    dep_name: roboplan-core-python
+    max_pin: 'x.x'
+  build_number: 36
+roboplan_examples:
+  build_number: 36
+roboplan_oink:
+  generate_dummy_package_with_run_deps:
+    dep_name: roboplan-oink-python
+    max_pin: 'x.x'
+  build_number: 36
+roboplan_ros_cpp:
+  build_number: 36
+roboplan_ros_examples:
+  build_number: 36
+roboplan_ros_franka:
+  build_number: 36
+roboplan_ros_py:
+  build_number: 36
+roboplan_ros_visualization:
+  build_number: 36
+roboplan_rrt:
+  generate_dummy_package_with_run_deps:
+    dep_name: roboplan-rrt-python
+    max_pin: 'x.x'
+  build_number: 36
+roboplan_simple_ik:
+  generate_dummy_package_with_run_deps:
+    dep_name: roboplan-simple-ik-python
+    max_pin: 'x.x'
+  build_number: 36
+roboplan_toppra:
+  generate_dummy_package_with_run_deps:
+    dep_name: roboplan-toppra-python
+    max_pin: 'x.x'
+  build_number: 36
+ros_gz:
+  build_number: 36
+ros_gz_sim:
+  build_number: 36
+ros_gz_sim_demos:
+  build_number: 36
+rtabmap:
+  # its tests (corelib/test) don't build with MSVC (as in jazzy, same 0.23.13)
+  additional_cmake_args: -DBUILD_TESTING=OFF
+  build_number: 36
+rtabmap_conversions:
+  build_number: 36
+rtabmap_demos:
+  build_number: 36
+rtabmap_examples:
+  build_number: 36
+rtabmap_launch:
+  build_number: 36
+rtabmap_odom:
+  build_number: 36
+rtabmap_ros:
+  build_number: 36
 rtabmap_rviz_plugins:
-  build_number: 31
+  build_number: 36
 rtabmap_slam:  # its recipe test stops the node for sure (package tests hung on macOS)
-  build_number: 31
+  build_number: 36
+rtabmap_sync:
+  build_number: 36
+rtabmap_util:
+  build_number: 36
+rtabmap_viz:
+  build_number: 36
 rviz_2d_overlay_plugins:
   build_number: 31
 rviz_common:
@@ -154,5 +553,31 @@ rviz_rendering:
   build_number: 31
 rviz_satellite:
   build_number: 31
+simulation:
+  build_number: 36
+slam_toolbox:
+  build_number: 36
 spatio_temporal_voxel_layer:
-  build_number: 31
+  build_number: 36
+trac_ik:
+  build_number: 36
+trac_ik_kinematics_plugin:
+  build_number: 36
+turtlebot3_gazebo:
+  build_number: 36
+turtlebot3_simulations:
+  build_number: 36
+ur:
+  build_number: 36
+ur_moveit_config:
+  build_number: 36
+ur_simulation_gz:
+  build_number: 36
+velodyne:
+  build_number: 36
+velodyne_pointcloud:
+  build_number: 36
+visp:
+  build_number: 36
+yasmin_pcl:
+  build_number: 36
